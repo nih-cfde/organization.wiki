@@ -1,2 +1,3 @@
+- [Home](./Home)
 - [CFDE Organization](/.CFDE-Organization)
      - [DCC Bi-Weekly Meetings](/.CFDE-DCC-Meetings)
