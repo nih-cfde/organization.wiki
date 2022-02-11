@@ -1,0 +1,10 @@
+DCC | Date | ID | Link | Agenda
+--- | --- | --- | --- | ---
+Ex-RNA | --- | 94480839736| -
+GTEx | Thursdays, 8 am | 98281286857 | https://zoom.us/j/98281286857?pwd=b0tCSyt0azNGNTh3Q3BEajlHVUZuUT09 | https://docs.google.com/document/d/1JePpSwELhq8PXnJ3f_7Ut130g32I1TtW-lzadAFQ48I/edit#
+HuBMAP | --- | 93907241573 |
+IDG | --- | 97551160524
+Kids First | Fridays, 7:30 | 97820758387 | https://us06web.zoom.us/j/97820758387?pwd=TzhNS1BqYlV6d1hRbWo4S200YU8wQT09 | https://docs.google.com/document/d/1u4ELsln_1j22hsXca_pimHXgPmqAKxU-3Pju0hrrlp4/edit#
+LINCS | Wednesdays, 9:30 am | 92829066415 | https://zoom.us/j/92829066415?pwd=di82UVVNbC85cVBidnlIY3NCWGhLdz09 | https://docs.google.com/document/d/1lR1BgNhMYU_099ZUpvBqtkIKGoX0gD0pFn8ZWEK9dQ0/edit
+Metabolomics | Mondays, 8 am | 
+SPARC | Thursdays, 10 am | 82865384258 | https://us06web.zoom.us/j/82865384258?pwd=ZUoyTjhlYityQXQ0QWoveFQ2OXpEZz09 | https://docs.google.com/document/d/1mKZi1IJjcJiL8aGIEYdS0KwGjF3eGnJjYQp2WDwhW8k/edit#
