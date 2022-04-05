@@ -1,4 +1,4 @@
-CFDE+DCC Bi-Weekly meetings are managed by the CFDE-CC through Outlook. Meetings are hosted in Zoom, but invitations and scheduling go through Outlook. Contact support@cfde.atlassian.net if you have any questions or concerns about these meetings.
+CFDE+DCC Bi-Weekly meetings are managed by the CFDE-CC through Outlook. Meetings are hosted in Zoom, but invitations and scheduling go through Outlook. All Zoom sessions are hosted by the CFDE Meetings account: nihcfde@gmail.com. Contact support@cfde.atlassian.net if you have any questions or concerns about these meetings.
 
 
 DCC | Date | ID | Link | Agenda
