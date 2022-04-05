@@ -11,3 +11,11 @@ Kids First | Fridays, 7:30 | 97820758387 | https://us06web.zoom.us/j/97820758387
 LINCS | Wednesdays, 9:30 am | 92829066415 | https://zoom.us/j/92829066415?pwd=di82UVVNbC85cVBidnlIY3NCWGhLdz09 | https://docs.google.com/document/d/1lR1BgNhMYU_099ZUpvBqtkIKGoX0gD0pFn8ZWEK9dQ0/edit
 Metabolomics | Mondays, 8 am | 
 SPARC | Thursdays, 10 am | 82865384258 | https://us06web.zoom.us/j/82865384258?pwd=ZUoyTjhlYityQXQ0QWoveFQ2OXpEZz09 | https://docs.google.com/document/d/1mKZi1IJjcJiL8aGIEYdS0KwGjF3eGnJjYQp2WDwhW8k/edit#
+
+## Meeting Checklist 
+
+- [ ] Confirm the date and time is correct on the outlook calendar 
+- [ ] Copy the Template Agenda and paste it above the previous meeting to keep agendas in reverse chronological order. Replace "Template" with the meeting date and time  
+- [ ] Move anything from the previous “Upcoming Agenda Topics” section into the current meeting and also delete it from the “Upcoming Agenda Topics” section
+- [ ] Make sure the agenda and zoom links are updated and correct on the invites. A detailed worflow for setting up zoom meetings is  on the [CFDE wiki page](https://github.com/dib-lab/cfde/wiki/Managing-CFDE-Zoom-Meetings). 
+- [ ] Send invites to the appropriate listserve
