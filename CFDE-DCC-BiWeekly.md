@@ -1,3 +1,5 @@
+_For the month of April, meetings are being hosted by the CFDE Coordinating Team. [View the schedule here.](https://docs.google.com/spreadsheets/d/1J_IrDwi6ov0wBnwy_h_WfFBTY9faSgR-zBTtklVv9_w/edit#gid=0)_
+
 CFDE+DCC Bi-Weekly meetings are managed by the CFDE-CC through Outlook. Meetings are hosted in Zoom, but invitations and scheduling go through Outlook. All Zoom sessions are hosted by the CFDE Meetings account: nihcfde@gmail.com. Contact support@cfde.atlassian.net if you have any questions or concerns about these meetings.
 
 
@@ -23,3 +25,5 @@ HuBMAP | Fridays, 9:30 am | 93907241573 | [Zoom](https://us06web.zoom.us/j/84055
 - [ ] Move anything from the previous “Upcoming Agenda Topics” section into the current meeting and also delete it from the “Upcoming Agenda Topics” section
 - [ ] Make sure the agenda and zoom links are updated and correct on the invites. A detailed worflow for setting up zoom meetings is  on the [CFDE wiki page](https://github.com/dib-lab/cfde/wiki/Managing-CFDE-Zoom-Meetings). 
 - [ ] Send invites to the appropriate listserve
+
+
