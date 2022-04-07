@@ -1,4 +1,4 @@
-_For the month of April, meetings are being hosted by the CFDE Coordinating Team. [View the schedule here.](https://docs.google.com/spreadsheets/d/1J_IrDwi6ov0wBnwy_h_WfFBTY9faSgR-zBTtklVv9_w/edit#gid=0)_
+_During April, meetings are being hosted by the Coordinating Team. [View the schedule here.](https://docs.google.com/spreadsheets/d/1J_IrDwi6ov0wBnwy_h_WfFBTY9faSgR-zBTtklVv9_w/edit#gid=0)_
 
 CFDE+DCC Bi-Weekly meetings are managed by the CFDE-CC through Outlook. Meetings are hosted in Zoom, but invitations and scheduling go through Outlook. All Zoom sessions are hosted by the CFDE Meetings account: nihcfde@gmail.com. Contact support@cfde.atlassian.net if you have any questions or concerns about these meetings.
 
